@@ -148,5 +148,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _body: {fileID: 830078579705857233}
   _explosionRadius: 5
-  _explosionForce: 50000
+  _explosionForce: 5
   _lifeTime: 7
