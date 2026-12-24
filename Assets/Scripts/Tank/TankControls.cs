@@ -117,7 +117,7 @@ namespace Tanks
                 {
                     ""name"": """",
                     ""id"": ""33265376-4747-45fc-884d-3869bc84791d"",
-                    ""path"": ""<Keyboard>/e"",
+                    ""path"": ""<Keyboard>/q"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",

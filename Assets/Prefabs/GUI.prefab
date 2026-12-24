@@ -111,6 +111,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6211969693399105059}
     m_Modifications:
+    - target: {fileID: 1697757203771670458, guid: cbf9e754e76425240ad0324b2f4c7a34, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2002289253106644683, guid: cbf9e754e76425240ad0324b2f4c7a34, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -198,8 +202,38 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1501543374156845397, guid: cbf9e754e76425240ad0324b2f4c7a34, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8923818431966788519}
   m_SourcePrefab: {fileID: 100100000, guid: cbf9e754e76425240ad0324b2f4c7a34, type: 3}
+--- !u!1 &2353451766159895613 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1501543374156845397, guid: cbf9e754e76425240ad0324b2f4c7a34, type: 3}
+  m_PrefabInstance: {fileID: 3782933903963864424}
+  m_PrefabAsset: {fileID: 0}
+--- !u!111 &8923818431966788519
+Animation:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2353451766159895613}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Animation: {fileID: 7400000, guid: 1e28a1740edeedf48a782cf60c46e058, type: 2}
+  m_Animations:
+  - {fileID: 7400000, guid: 1e28a1740edeedf48a782cf60c46e058, type: 2}
+  - {fileID: 7400000, guid: 5335e9cb3bf16dd4488c6d0bb82462ec, type: 2}
+  - {fileID: 0}
+  - {fileID: 7400000, guid: 7ddf2c52a6f74df4ca1a9c363f75119d, type: 2}
+  - {fileID: 7400000, guid: 060ede5914bee884b992944f8423f4d4, type: 2}
+  - {fileID: 7400000, guid: 7fb8dff91f31ec346bdce6fbbe21959c, type: 2}
+  - {fileID: 7400000, guid: 49f0613b5541a084daad9140e34d3966, type: 2}
+  m_WrapMode: 0
+  m_PlayAutomatically: 0
+  m_AnimatePhysics: 0
+  m_CullingType: 0
 --- !u!224 &3437971788335467427 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2002289253106644683, guid: cbf9e754e76425240ad0324b2f4c7a34, type: 3}

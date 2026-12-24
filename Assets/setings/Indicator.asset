@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <Settings>k__BackingField:
   - Mult: 1
-    Text: ohhh...
+    Text: 
     Clip: {fileID: 0}
   - Mult: 2
     Text: yeeeep
@@ -29,5 +29,5 @@ MonoBehaviour:
     Text: YOU CAN MORE!!!
     Clip: {fileID: 0}
   - Mult: 6
-    Text: IMPOSSIBLE....
+    Text: CARNAGE!!!
     Clip: {fileID: 0}
