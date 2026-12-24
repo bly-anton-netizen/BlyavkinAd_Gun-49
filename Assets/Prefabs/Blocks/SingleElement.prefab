@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 8547772388771006563}
   - component: {fileID: 7436400298901457929}
   m_Layer: 7
-  m_Name: Cube
+  m_Name: SingleElement
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -92,7 +92,7 @@ BoxCollider:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5705733233914405951}
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 13400000, guid: 2add07335073bc14ba1be6d7a73ce76e, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0

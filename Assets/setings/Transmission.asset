@@ -62,8 +62,8 @@ MonoBehaviour:
   - serializedVersion: 2
     m_Curve:
     - serializedVersion: 3
-      time: 50.00001
-      value: 800.0008
+      time: 50
+      value: 800
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -72,7 +72,7 @@ MonoBehaviour:
       outWeight: 0
     - serializedVersion: 3
       time: 80
-      value: 1200.0005
+      value: 1200
       inSlope: 0
       outSlope: 0
       tangentMode: 0

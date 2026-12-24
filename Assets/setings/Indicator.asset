@@ -18,16 +18,16 @@ MonoBehaviour:
     Clip: {fileID: 0}
   - Mult: 2
     Text: yeeeep
-    Clip: {fileID: 0}
+    Clip: {fileID: 7400000, guid: 1e28a1740edeedf48a782cf60c46e058, type: 2}
   - Mult: 3
     Text: YEEESSS
-    Clip: {fileID: 0}
+    Clip: {fileID: 7400000, guid: 5335e9cb3bf16dd4488c6d0bb82462ec, type: 2}
   - Mult: 4
     Text: NO BAD
-    Clip: {fileID: 0}
+    Clip: {fileID: 7400000, guid: 7ddf2c52a6f74df4ca1a9c363f75119d, type: 2}
   - Mult: 5
     Text: YOU CAN MORE!!!
-    Clip: {fileID: 0}
+    Clip: {fileID: 7400000, guid: 060ede5914bee884b992944f8423f4d4, type: 2}
   - Mult: 6
     Text: CARNAGE!!!
-    Clip: {fileID: 0}
+    Clip: {fileID: 7400000, guid: 7fb8dff91f31ec346bdce6fbbe21959c, type: 2}
